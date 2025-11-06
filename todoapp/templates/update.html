@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="POST" action="{% url 'update' todo.id %}">
+        {% csrf_token %}
+        <label>Update Todolist</label>
+        <input name="todo" type="text" value="{{todo.title}}" type="text"/>
+        <button type="submit">Submit</button>
+        <input name="todo1" type="text" value="{{todo.status}}" type="text"/>
+    </form>
+</body>
+</html>
